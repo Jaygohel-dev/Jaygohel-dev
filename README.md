@@ -21,10 +21,10 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=Jaygohel-dev&color=blue&style=flat-square)
 
 ## 🚀 About Me  
-- 🌱 I’m currently learning **MERN Stack & DevOps**  
+- 🌱 I’m currently learning **MERN stack & Mastering Frontend**  
 - 💡 Passionate about **problem-solving & full-stack development**  
 - 🎯 Building **real-world projects** to enhance my skills  
-- 💬 Ask me about **JavaScript, React, Node.js, and MongoDB**  
+- 💬 Ask me about **JavaScript, React, HTML, and CSS**  
 
 ---
 
